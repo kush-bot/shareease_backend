@@ -45,7 +45,7 @@ router.post('/upload',upload.single("file"),(req:Request,res:Response)=>{
 })
 
 router.get('/getfiles',(req:Request,res:Response)=>{
-    let output:Rec>[]=[]
+    let output:[{}]=[]
 
     for(const [key,value] of files){
         if(Date.now() > value.expireAt){
